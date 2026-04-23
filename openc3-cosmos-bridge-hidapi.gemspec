@@ -7,9 +7,9 @@ spec = Gem::Specification.new do |s|
   s.description = <<-EOF
     This bridge provides an interface for bridges to connect to HID device using libHIDAPI.
   EOF
-  s.licenses = ['AGPL-3.0-only', 'Nonstandard']
-  s.authors = ['Ryan Melton']
-  s.email = ['ryan@openc3.com']
+  s.licenses = ['MIT']
+  s.authors = ['OpenC3, Inc.']
+  s.email = ['plugins@openc3.com']
   s.homepage = 'https://github.com/OpenC3/openc3'
   s.platform = Gem::Platform::RUBY
 
